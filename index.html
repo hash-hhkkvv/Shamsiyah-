@@ -6,9 +6,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>For Shamsiyah ❤️</title>
 
-<style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
 
+<style>
 :root {
   --green:#526b55;
   --dark:#293b30;
@@ -23,7 +23,9 @@
   box-sizing:border-box;
 }
 
-html { scroll-behavior:smooth; }
+html {
+  scroll-behavior:smooth;
+}
 
 body {
   font-family:'DM Sans',sans-serif;
@@ -293,6 +295,8 @@ footer {
   letter-spacing:1px;
 }
 
+/* MUSIC PLAYER */
+
 .music {
   position:fixed;
   bottom:20px;
@@ -316,11 +320,42 @@ footer {
   border-radius:50%;
   cursor:pointer;
   font-size:15px;
+  color:white;
 }
 
 .music span {
   font-size:11px;
   letter-spacing:.5px;
+}
+
+.music.playing {
+  box-shadow:0 0 20px #c4a66a66;
+}
+
+.bars {
+  display:flex;
+  align-items:center;
+  gap:3px;
+  height:20px;
+}
+
+.bars i {
+  width:3px;
+  height:5px;
+  background:var(--gold);
+  border-radius:5px;
+}
+
+.music.playing .bars i {
+  animation:wave .6s infinite alternate;
+}
+
+.bars i:nth-child(2){animation-delay:.2s}
+.bars i:nth-child(3){animation-delay:.4s}
+.bars i:nth-child(4){animation-delay:.1s}
+
+@keyframes wave {
+  to {height:18px}
 }
 
 .reveal {
@@ -343,13 +378,18 @@ footer {
 
 <body>
 
+<!-- OPENING SCREEN -->
+
 <div class="hero">
+
   <div class="flower f1">✿</div>
   <div class="flower f2">❀</div>
   <div class="flower f3">✿</div>
   <div class="flower f4">❁</div>
 
-  <div class="small">A little something for someone special</div>
+  <div class="small">
+    A little something for someone special
+  </div>
 
   <h1>Dear <span>Shamsiyah.</span></h1>
 
@@ -359,18 +399,28 @@ footer {
     a moment to celebrate one of those people.
   </p>
 
-  <button class="main-btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">
+  <button class="main-btn"
+  onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">
     A MESSAGE FOR YOU ↓
   </button>
+
 </div>
 
+
+<!-- APPRECIATION LETTER -->
+
 <section class="letter-section" id="letter">
+
   <div class="container reveal">
 
-    <div class="section-label">A few words from the heart</div>
+    <div class="section-label">
+      A few words from the heart
+    </div>
+
     <h2>Dear Shamsiyah,</h2>
 
     <div class="letter">
+
       <h3>To a wonderful friend...</h3>
 
       <p>
@@ -404,14 +454,27 @@ footer {
         I'm grateful to have you as a friend.
       </p>
 
-      <div class="signature">With appreciation ❤️</div>
+      <div class="signature">
+        With appreciation ❤️
+      </div>
+
     </div>
+
   </div>
+
 </section>
 
+
+<!-- HER QUALITIES -->
+
 <section>
+
   <div class="container reveal">
-    <div class="section-label">Things worth celebrating</div>
+
+    <div class="section-label">
+      Things worth celebrating
+    </div>
+
     <h2>What makes you special</h2>
 
     <p class="intro">
@@ -424,35 +487,52 @@ footer {
       <div class="quality">
         <div class="symbol">🌷</div>
         <h3>Your Kindness</h3>
-        <p>The little ways you show care and make people feel valued.</p>
+        <p>
+          The little ways you show care and make people feel valued.
+        </p>
       </div>
 
       <div class="quality">
         <div class="symbol">☀️</div>
         <h3>Your Presence</h3>
-        <p>Sometimes just having a good friend around makes a difference.</p>
+        <p>
+          Sometimes just having a good friend around makes a difference.
+        </p>
       </div>
 
       <div class="quality">
         <div class="symbol">🦋</div>
         <h3>Your Personality</h3>
-        <p>The unique person you are, and all the little things that make you you.</p>
+        <p>
+          The unique person you are, and all the little things that make you you.
+        </p>
       </div>
 
       <div class="quality">
         <div class="symbol">🤍</div>
         <h3>Your Friendship</h3>
-        <p>A friendship I genuinely appreciate and never want to take for granted.</p>
+        <p>
+          A friendship I genuinely appreciate and never want to take for granted.
+        </p>
       </div>
 
     </div>
+
   </div>
+
 </section>
 
+
+<!-- LITTLE REMINDER -->
+
 <section class="note-section">
+
   <div class="container reveal">
 
-    <div class="section-label">Please remember</div>
+    <div class="section-label">
+      Please remember
+    </div>
+
     <h2>A little reminder</h2>
 
     <div class="note">
@@ -467,12 +547,19 @@ footer {
     </p>
 
   </div>
+
 </section>
 
+
+<!-- CLOSING -->
+
 <section class="closing">
+
   <div class="container reveal">
 
-    <div class="section-label">And finally...</div>
+    <div class="section-label">
+      And finally...
+    </div>
 
     <h2>Thank you, Shamsiyah.</h2>
 
@@ -487,53 +574,98 @@ footer {
 
     <div class="heart">🤍</div>
 
-    <p>May beautiful things always find their way to you.</p>
+    <p>
+      May beautiful things always find their way to you.
+    </p>
 
   </div>
+
 </section>
+
 
 <footer>
   MADE WITH APPRECIATION · FOR SHAMSIYAH
 </footer>
 
-<!-- BACKGROUND MUSIC -->
-<div class="music">
-  <span>♫ Feeling — FOLA</span>
-  <button id="musicBtn" onclick="toggleMusic()">▶</button>
+
+<!-- MUSIC PLAYER -->
+
+<div class="music" id="musicPlayer">
+
+  <div class="bars">
+    <i></i><i></i><i></i><i></i>
+  </div>
+
+  <span>Lost — FOLA</span>
+
+  <button id="musicBtn" aria-label="Play music">
+    ▶
+  </button>
+
 </div>
 
 <audio id="song" loop preload="none">
-  <source src="Feeling.mp3" type="audio/mpeg">
+  <source src="Lost.mp3" type="audio/mpeg">
 </audio>
 
+
 <script>
+
+// MUSIC CONTROLS
+
 const song = document.getElementById('song');
 const musicBtn = document.getElementById('musicBtn');
+const musicPlayer = document.getElementById('musicPlayer');
 
 function toggleMusic() {
+
   if (song.paused) {
+
     song.play().then(() => {
+
       musicBtn.textContent = 'Ⅱ';
+      musicPlayer.classList.add('playing');
+
     }).catch(() => {
-      alert('Please add the music audio file named feeling.mp3 to your GitHub repository.');
+
+      alert('Please check that Lost.mp3 has been uploaded to your GitHub repository.');
+
     });
+
   } else {
+
     song.pause();
+
     musicBtn.textContent = '▶';
+    musicPlayer.classList.remove('playing');
+
   }
+
 }
 
+musicBtn.addEventListener('click', toggleMusic);
+
+
+// ANIMATED SCROLL REVEALS
+
 const observer = new IntersectionObserver(entries => {
+
   entries.forEach(entry => {
+
     if (entry.isIntersecting) {
+
       entry.target.classList.add('show');
+
     }
+
   });
+
 }, {threshold:0.15});
 
 document.querySelectorAll('.reveal').forEach(el => {
   observer.observe(el);
 });
+
 </script>
 
 </body>
